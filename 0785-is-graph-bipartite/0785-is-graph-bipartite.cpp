@@ -2,30 +2,23 @@ class Solution {
 public:
     bool isBipartite(vector<vector<int>>& graph) {
         int n = graph.size();
-        vector<int>color(n,-1);
-        for(int i=0;i<n;i++)
-        {
-            if(color[i]==-1)
-            {
-                color[i]=0;
-                queue<int>q;
+        vector<int> color(n, -1);
+        queue<int> q;
+        for(int i = 0; i < n; i++) {
+            if(color[i] == -1) {
                 q.push(i);
-
-                 while(!q.empty())
-                {
+                color[i] = 0;
+                while(!q.empty()) {
                     int node = q.front();
                     q.pop();
-
-                    for(auto &neigh:graph[node])
-                    {
-                        if(color[neigh]==-1)
-                        {
-                            if(color[node]) color[neigh]=0;
-                            else color[neigh]=1;
-                            q.push(neigh);
+                    for(auto it : graph[node]) {
+                        if(color[it] == -1) {
+                            color[it] = 1 - color[node];
+                            q.push(it);
                         }
-                        else if(color[neigh]!=color[node]) continue;
-                        else return false;
+                        else if(color[it] == color[node]) {
+                            return false;
+                        }
                     }
                 }
             }
