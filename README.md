@@ -1633,4 +1633,8 @@ Collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
