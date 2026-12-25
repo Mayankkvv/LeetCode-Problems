@@ -115,6 +115,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0563-binary-tree-tilt](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0563-binary-tree-tilt) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [0687-longest-univalue-path](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0687-longest-univalue-path) |
 | [0690-employee-importance](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0690-employee-importance) |
 | [0695-max-area-of-island](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0695-max-area-of-island) |
@@ -463,6 +464,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0222-count-complete-tree-nodes](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1386-cinema-seat-allocation](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/1386-cinema-seat-allocation) |
@@ -795,6 +797,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0486-predict-the-winner) |
 | [0670-maximum-swap](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0670-maximum-swap) |
+| [0672-bulb-switcher-ii](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [0754-reach-a-number](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0754-reach-a-number) |
 | [0808-soup-servings](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0808-soup-servings) |
 | [0836-rectangle-overlap](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0836-rectangle-overlap) |
@@ -1273,6 +1276,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0547-number-of-provinces](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [0690-employee-importance](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0690-employee-importance) |
 | [0695-max-area-of-island](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/Mayankkvv/LeetCode-Problems/tree/master/0721-accounts-merge) |
